@@ -78,26 +78,6 @@ h1, h2, h3, h4, .font-title {
   font-family: 'Space Grotesk', sans-serif;
 }
 
-/* --- EFEITO GLOBAL DO SCANNER --- */
-.page-scanner {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 3px;
-  background: linear-gradient(90deg, transparent, var(--color-primary), var(--color-primary), transparent);
-  box-shadow: 0 0 15px var(--color-primary), 0 0 5px var(--color-primary-glow);
-  z-index: 0;
-  pointer-events: none;
-  animation: global-laser-scan 8s infinite ease-in-out;
-}
-
-@keyframes global-laser-scan {
-  0% { top: 0%; }
-  50% { top: 100%; }
-  100% { top: 0%; }
-}
-
 /* Canvas de Partículas */
 #particle-canvas {
   position: fixed;
