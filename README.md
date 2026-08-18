@@ -2,21 +2,69 @@
 
 ## ART.TECH — Processo Criativo
 
-**O Entrelaçamento Quântico** é um projeto experimental de **Arte + Tecnologia** que reúne seis etapas de exploração criativa, conectando conceitos de **ontologia, ecossistemas de inovação, visualização de dados, experiências 3D, arte generativa e computação criativa**.
+**O Entrelaçamento Quântico** é um projeto autoral desenvolvido a partir da experiência no curso de **Arte e Tecnologia da Escola Brasileira de Arte e Tecnologia (EBAT)**.
 
-A proposta parte da metáfora do entrelaçamento quântico: diferentes projetos tornam-se conectados de tal forma que o estado de um deles influencia e estabelece relações com os demais, independentemente da distância entre eles.
+A formação da EBAT combina arte, inovação e tecnologia, com uma abordagem prática voltada à experimentação, ao desenvolvimento de habilidades contemporâneas e à criação de projetos autorais. O curso explora diferentes linguagens, entre elas **Inteligência Artificial, Computação Criativa, Vibe Coding, programação com p5.js, animação, gamificação, vídeo interativo, instalações multimídia e tecnologias interativas**.
 
-> **Seis projetos, com diversas linguagens e uma mesma trajetória de experimentação entre arte, tecnologia e informação.**
+🔗 **Escola Brasileira de Arte e Tecnologia (EBAT):**
+https://ebat.com.br/
 
-🔗 **Projeto:** https://projetos-ebat.github.io/O-Entrelacamento-Quantico/
+🔗 **Projeto:**
+https://projetos-ebat.github.io/O-Entrelacamento-Quantico/
 
 ---
 
 ## Sobre o projeto
 
-O projeto documenta um processo criativo desenvolvido em diferentes etapas, explorando progressivamente novas possibilidades de interação entre **dados, mapas, interfaces, inteligência artificial, programação criativa e experiências audiovisuais**.
+**O Entrelaçamento Quântico** nasceu como resultado do processo de aprendizagem e experimentação proporcionado pelo curso de **Arte e Tecnologia da EBAT**.
 
-A trajetória parte de um **conceito teórico sobre ontologia e organização do conhecimento**, passa pela criação de um **jogo educativo**, evolui para um **portal interativo de visualização de ecossistemas**, chega a uma **experiência 3D geoespacial** e culmina em **experimentos visuais e filtros interativos desenvolvidos no TouchDesigner**.
+A partir dos conhecimentos desenvolvidos ao longo da formação, o projeto reúne diferentes experimentos que atravessam **arte, tecnologia, inteligência artificial, programação criativa, visualização de dados, ontologias, jogos, experiências 3D, geolocalização, sistemas de partículas e processamento audiovisual**.
+
+A proposta é investigar como diferentes tecnologias podem ser utilizadas não apenas como ferramentas funcionais, mas como **linguagens para criação artística e construção de experiências interativas**.
+
+O nome **"Entrelaçamento Quântico"** funciona como uma metáfora para o próprio processo criativo: diferentes conceitos, tecnologias e experimentos são desenvolvidos separadamente, mas permanecem conectados por uma mesma trajetória de investigação.
+
+> **Seis projetos, diferentes linguagens e uma mesma trajetória de experimentação entre arte, tecnologia e informação.**
+
+---
+
+# Origem e contexto
+
+O projeto surgiu dentro da proposta de formação da **EBAT — Escola Brasileira de Arte e Tecnologia**, uma escola-laboratório voltada à formação em arte, inovação e tecnologia e à preparação para a economia criativa e o futuro do trabalho.
+
+A formação em **Arte e Tecnologia** possui uma abordagem que combina fundamentos criativos, linguagens contemporâneas e tecnologias aplicadas, com produção prática orientada à construção de portfólio e ao desenvolvimento de projetos autorais.
+
+Nesse contexto, **O Entrelaçamento Quântico** representa uma síntese prática desse processo de aprendizagem: conceitos estudados durante a formação foram transformados em experimentos digitais, interfaces, jogos, visualizações, experiências imersivas e trabalhos de arte generativa.
+
+O projeto também evidencia uma característica central da formação: **aprender tecnologia através da experimentação e utilizar a tecnologia como linguagem artística**.
+
+---
+
+# Processo criativo
+
+O desenvolvimento do projeto percorre diferentes níveis de complexidade:
+
+```text
+CONCEITO
+   ↓
+ONTOLOGIA
+   ↓
+INFORMAÇÃO
+   ↓
+INTERAÇÃO
+   ↓
+GAMIFICAÇÃO
+   ↓
+VISUALIZAÇÃO
+   ↓
+EXPERIÊNCIA 3D
+   ↓
+ARTE GENERATIVA
+   ↓
+PROCESSAMENTO AUDIOVISUAL
+```
+
+Cada etapa utiliza uma linguagem tecnológica diferente, permitindo experimentar formas distintas de transformar conceitos abstratos em experiências visuais e interativas.
 
 ---
 
@@ -32,12 +80,13 @@ O projeto utiliza um mapa vetorial do estado do Rio de Janeiro para representar 
 
 ### Recursos
 
-* Mapa vetorial do Rio de Janeiro organizado por regiões;
-* Abordagem teórica de Engenharia de Ontologias;
+* Mapa vetorial do Rio de Janeiro;
+* Engenharia de Ontologias;
 * Modelo PMEST;
-* Internacionalização dinâmica PT/EN;
+* Internacionalização PT/EN;
 * Animações baseadas em scroll;
-* Interface com estética futurista e efeito glassmorphism.
+* Interface futurista;
+* Efeito glassmorphism.
 
 ### Tecnologias
 
@@ -49,22 +98,23 @@ O projeto utiliza um mapa vetorial do estado do Rio de Janeiro para representar 
 
 ### OntoMatch: Tríplice Hélice
 
-A segunda etapa transforma os conceitos do ecossistema de inovação em uma experiência **lúdica e educativa**.
+A segunda etapa transforma conceitos relacionados ao ecossistema de inovação em uma experiência **lúdica e educativa**.
 
-O **OntoMatch** utiliza a mecânica de jogos Match-3 para representar relações entre atores do ecossistema de inovação fluminense.
+O **OntoMatch** utiliza a mecânica de jogos Match-3 para representar relações entre diferentes atores do ecossistema de inovação.
 
-O jogador deve combinar entidades adjacentes para promover sua evolução, reduzir **silos informacionais** e consolidar conexões dentro do ecossistema.
+O jogador deve combinar entidades adjacentes para promover sua evolução, reduzir **silos informacionais** e estabelecer novas conexões.
 
 ### Recursos
 
 * Tabuleiro dinâmico 5×5;
-* Mecânica de inserção e visualização prévia de peças;
-* Algoritmo **BFS** para identificação de combinações;
+* Mecânica de combinação de peças;
+* Identificação de combinações;
+* Algoritmo BFS;
 * Evolução das entidades;
-* Obstáculos representando "Silos de Dados";
+* Obstáculos representando silos de dados;
 * Ferramentas de limpeza;
-* Dashboard com métricas do ecossistema;
-* Indicador de Índice de Inovação.
+* Dashboard de métricas;
+* Índice de inovação.
 
 ### Exemplo de evolução
 
@@ -86,17 +136,17 @@ Centro de P&D
 
 ### Ontologia & Ecossistema Fluminense
 
-A terceira etapa transforma o conceito de ontologia em um **portal interativo de ciência da informação**.
+A terceira etapa transforma os conceitos de ontologia em um **portal interativo de ciência da informação**.
 
-A interface utiliza um mapa SVG interativo conectado a um painel lateral que apresenta informações sobre entidades pertencentes ao ecossistema de inovação fluminense, incluindo **academia, empresas e governo**.
+A interface utiliza um mapa SVG conectado a um painel lateral para apresentar informações sobre entidades do ecossistema de inovação fluminense.
 
 ### Recursos
 
 * Mapa SVG responsivo;
-* Identificação interativa dos municípios;
+* Municípios interativos;
 * Painel lateral dinâmico;
-* Exibição de metadados e tags;
-* Rede de conexões animada;
+* Metadados e tags;
+* Rede de conexões;
 * Canvas 2D;
 * Internacionalização PT/EN;
 * Alternância de tema;
@@ -106,29 +156,27 @@ A interface utiliza um mapa SVG interativo conectado a um painel lateral que apr
 
 `HTML5` · `CSS3` · `JavaScript Vanilla` · `SVG` · `Canvas 2D API` · `Lucide Icons` · `Antigravity`
 
-> **Nota:** os nomes associados às regiões clicáveis ainda necessitam de ajustes, pois parte da nomenclatura foi gerada automaticamente durante o processo de prototipação.
-
 ---
 
 ## ETAPA 04 — Experiência 3D
 
 ### O planeta Terra e o mapa do Rio de Janeiro
 
-A quarta etapa introduz uma experiência **3D cinematográfica e interativa**, desenvolvida em WEBGL.
+A quarta etapa introduz uma experiência **3D e imersiva**, utilizando WEBGL.
 
-A experiência começa com a representação do planeta Terra em rotação e utiliza as coordenadas geográficas reais do Rio de Janeiro para realizar uma transição progressiva até o mapa da região.
+A experiência parte de uma representação do planeta Terra em rotação e realiza uma transição progressiva até o mapa do Rio de Janeiro, utilizando coordenadas geográficas para orientar a navegação.
 
 ### Recursos
 
 * Globo terrestre 3D;
 * Textura da Terra;
-* Wireframe neon;
+* Wireframe;
 * Rotação espacial;
-* Conversão de latitude/longitude para coordenadas cartesianas 3D;
-* Zoom de câmera exponencial;
+* Conversão de latitude/longitude;
+* Coordenadas cartesianas 3D;
+* Zoom de câmera;
 * Transição cinematográfica;
-* Projeção de mapa SVG;
-* Interação com elementos geográficos.
+* Projeção de mapa SVG.
 
 ### Tecnologias
 
@@ -136,23 +184,23 @@ A experiência começa com a representação do planeta Terra em rotação e uti
 
 ---
 
-## ETAPA 05 — Arte Visual
+## ETAPA 05 — Arte Generativa
 
 ### O mapa do Rio de Janeiro
 
-A quinta etapa explora a **arte generativa e os sistemas de partículas** utilizando P5.js.
+A quinta etapa explora a **arte generativa** através de sistemas de partículas e interação em tempo real.
 
-O mapa SVG do estado do Rio de Janeiro recebe um efeito de pulsação, enquanto partículas interativas acompanham o movimento do cursor e são influenciadas por uma simulação de vento virtual.
+O mapa SVG do estado do Rio de Janeiro recebe efeitos de pulsação, enquanto partículas respondem ao movimento do cursor e a uma simulação de vento virtual.
 
 ### Recursos
 
-* Renderização do mapa do Rio de Janeiro em SVG;
+* Renderização do mapa em SVG;
 * Pulsação harmônica;
 * Sistema de partículas;
 * Interação com o cursor;
 * Simulação de vento;
 * Gravidade reversa;
-* Eventos de hover nos municípios;
+* Eventos de hover;
 * Animações generativas.
 
 ### Tecnologias
@@ -165,9 +213,9 @@ O mapa SVG do estado do Rio de Janeiro recebe um efeito de pulsação, enquanto 
 
 ### Filtros e Experimentos Visuais
 
-A etapa final amplia a investigação para o campo do **vídeo generativo e processamento visual em tempo real**, utilizando o TouchDesigner.
+A etapa final amplia a investigação para o campo do **processamento audiovisual em tempo real**, utilizando TouchDesigner.
 
-Foram desenvolvidos diferentes experimentos de manipulação de imagem, filtros e interação visual.
+Foram desenvolvidos diferentes experimentos de manipulação de imagem, filtros e interações visuais.
 
 ### Experimentos
 
@@ -179,26 +227,94 @@ Foram desenvolvidos diferentes experimentos de manipulação de imagem, filtros 
 6. Retângulo negativo em preto e branco
 7. Retângulo branco
 
-### Recursos
-
-* Processamento de vídeo em tempo real;
-* Manipulação audiovisual;
-* Filtros dinâmicos;
-* Interação com movimento;
-* Detecção de elementos;
-* Mapeamento de texturas;
-* Operadores TOPs e CHOPs;
-* Geração de efeitos visuais.
-
 ### Tecnologias
 
 `TouchDesigner` · `TOPs` · `CHOPs` · `Arte Generativa` · `Interatividade`
 
 ---
 
-# Arquitetura conceitual
+# Tecnologias exploradas
 
-As etapas podem ser compreendidas como uma evolução de diferentes camadas de representação:
+| Tecnologia        | Aplicação                     |
+| ----------------- | ----------------------------- |
+| **HTML5 / CSS3**  | Estrutura e interfaces web    |
+| **JavaScript**    | Interatividade e lógica       |
+| **React.js**      | Desenvolvimento do jogo       |
+| **TypeScript**    | Estrutura e tipagem           |
+| **Tailwind CSS**  | Interface e estilização       |
+| **P5.js**         | Computação e arte generativa  |
+| **WEBGL**         | Experiências 3D               |
+| **SVG**           | Mapas e visualização vetorial |
+| **Canvas 2D**     | Redes e animações             |
+| **TouchDesigner** | Processamento audiovisual     |
+| **Lucide Icons**  | Iconografia                   |
+| **Google Fonts**  | Tipografia                    |
+| **Gemini**        | Apoio ao desenvolvimento      |
+| **Antigravity**   | Prototipação                  |
+
+---
+
+# Conceitos explorados
+
+O projeto conecta diferentes campos de conhecimento:
+
+* 🎨 Arte e tecnologia
+* 💻 Computação criativa
+* 🧠 Inteligência Artificial
+* 🕸️ Engenharia de ontologias
+* 🗺️ Visualização de dados
+* 🌐 Ecossistemas de inovação
+* 🎮 Gamificação
+* 🌎 Geolocalização
+* 🧊 Computação gráfica 3D
+* 🎥 Processamento audiovisual
+* ✨ Arte generativa
+* 🖱️ Interatividade
+* 📊 Visualização de informações
+
+---
+
+# Relação com a formação da EBAT
+
+A construção do projeto acompanha diferentes competências presentes na formação em **Arte e Tecnologia da EBAT**, que trabalha a integração entre criatividade, programação, inteligência artificial, computação criativa, imagem, movimento e interatividade.
+
+O projeto pode ser entendido, portanto, não apenas como um produto final, mas como um **registro do processo de aprendizagem e experimentação** realizado durante a formação.
+
+A cada etapa, uma nova tecnologia é incorporada ao processo criativo:
+
+```text
+INTELIGÊNCIA ARTIFICIAL
+          +
+COMPUTAÇÃO CRIATIVA
+          +
+PROGRAMAÇÃO
+          +
+VISUALIZAÇÃO
+          +
+INTERATIVIDADE
+          +
+ARTE
+          ↓
+   PROJETO AUTORAL
+```
+
+Essa abordagem está alinhada à proposta da EBAT de utilizar a formação para desenvolver repertório, experimentação prática e projetos autorais voltados à economia criativa.
+
+---
+
+# Objetivo
+
+**O Entrelaçamento Quântico** busca investigar como diferentes tecnologias podem se transformar em **linguagens artísticas**, utilizando código, dados, inteligência artificial e interfaces interativas como instrumentos de criação.
+
+Mais do que apresentar aplicações independentes, o projeto procura demonstrar que conceitos aparentemente distintos podem ser conectados através de um processo contínuo de experimentação.
+
+Assim como o conceito que dá nome ao projeto, cada experimento permanece conectado aos demais por uma mesma trajetória:
+
+> **aprender → experimentar → criar → conectar → transformar**
+
+---
+
+# Estrutura conceitual
 
 ```text
 ┌─────────────────────────────────────────┐
@@ -234,79 +350,17 @@ As etapas podem ser compreendidas como uma evolução de diferentes camadas de r
 
 ---
 
-# Tecnologias exploradas
-
-O projeto utiliza diferentes tecnologias e frameworks de acordo com a natureza de cada experimento:
-
-| Tecnologia                 | Aplicação                                  |
-| -------------------------- | ------------------------------------------ |
-| **HTML5 / CSS3**           | Estrutura e interfaces web                 |
-| **JavaScript**             | Interatividade e lógica das aplicações     |
-| **React.js**               | Desenvolvimento do jogo OntoMatch          |
-| **TypeScript**             | Tipagem e estrutura do jogo                |
-| **Tailwind CSS**           | Estilização da interface                   |
-| **P5.js**                  | Arte generativa e experiências interativas |
-| **WEBGL**                  | Experiência 3D                             |
-| **SVG**                    | Mapas e visualização vetorial              |
-| **Canvas 2D**              | Redes e animações                          |
-| **TouchDesigner**          | Processamento audiovisual em tempo real    |
-| **Lucide Icons**           | Iconografia                                |
-| **Google Fonts / Raleway** | Tipografia                                 |
-| **Gemini**                 | Apoio ao desenvolvimento com IA            |
-| **Antigravity**            | Apoio à prototipação                       |
-
----
-
-# Conceitos explorados
-
-O projeto articula diferentes áreas:
-
-* 🎨 Arte generativa
-* 💻 Computação criativa
-* 🧠 Inteligência artificial
-* 🕸️ Ontologias
-* 🗺️ Visualização geográfica
-* 🌐 Ecossistemas de inovação
-* 🎮 Gamificação
-* 🌎 Geolocalização
-* 🧊 Computação gráfica 3D
-* 🎥 Processamento de vídeo
-* ✨ Interatividade
-* 📊 Visualização de dados
-
----
-
-# Objetivo
-
-Mais do que reunir diferentes experimentos tecnológicos, **O Entrelaçamento Quântico** propõe uma investigação sobre como diferentes linguagens computacionais podem ser utilizadas para transformar **informação em experiência**.
-
-Cada etapa representa uma camada dessa investigação:
-
-```text
-CONCEITO
-   ↓
-INFORMAÇÃO
-   ↓
-INTERAÇÃO
-   ↓
-VISUALIZAÇÃO
-   ↓
-EXPERIÊNCIA
-   ↓
-ARTE
-```
-
-Nesse sentido, o projeto explora a fronteira entre **ciência da informação, tecnologia e expressão artística**, utilizando a programação não apenas como ferramenta funcional, mas também como meio de criação.
-
----
-
 # Acesso
 
-🌐 **Experiência principal**
+### Projeto
 
-https://projetos-ebat.github.io/O-Entrelacamento-Quantico/
+🌐 https://projetos-ebat.github.io/O-Entrelacamento-Quantico/
 
-O site reúne as seis etapas do processo criativo e disponibiliza os acessos às respectivas experiências, aplicações, explicações e arquivos associados.
+### EBAT — Escola Brasileira de Arte e Tecnologia
+
+🌐 https://ebat.com.br/
+
+A EBAT é uma escola-laboratório de arte, inovação e tecnologia, com formação voltada às novas tecnologias e à indústria criativa.
 
 ---
 
@@ -314,14 +368,22 @@ O site reúne as seis etapas do processo criativo e disponibiliza os acessos às
 
 **Marina Micas Jardim**
 
-Projeto **ART.TECH — Processo Criativo**
+Projeto desenvolvido como parte da formação em **Arte e Tecnologia da Escola Brasileira de Arte e Tecnologia — EBAT**.
 
-Desenvolvido e mantido por **Marina Micas Jardim**, com auxílio de ferramentas de **Inteligência Artificial** no processo de desenvolvimento e experimentação.
+O projeto representa uma experiência autoral de aprendizagem, experimentação e desenvolvimento, integrando conhecimentos de **arte, tecnologia, inteligência artificial, programação criativa e interatividade**.
+
+---
+
+# Agradecimentos
+
+À **Escola Brasileira de Arte e Tecnologia (EBAT)** pela formação, pelo ambiente de experimentação e pela oportunidade de explorar as relações entre **arte, criatividade e tecnologia**.
+
+A proposta pedagógica da formação valoriza a produção prática e o desenvolvimento de projetos autorais, proporcionando um espaço para que diferentes ferramentas e linguagens possam ser experimentadas ao longo da jornada.
 
 ---
 
 ## Licença
 
-Este projeto possui caráter experimental, artístico e educacional.
+Este projeto possui caráter **educacional, experimental e artístico**.
 
 Para utilização, reprodução ou adaptação dos códigos, conteúdos e elementos visuais, recomenda-se consultar a autora.
