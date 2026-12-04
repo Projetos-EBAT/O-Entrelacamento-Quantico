@@ -24,7 +24,7 @@ A proposta é investigar como diferentes tecnologias podem ser utilizadas não a
 
 O nome **"Entrelaçamento Quântico"** funciona como uma metáfora para o próprio processo criativo: diferentes conceitos, tecnologias e experimentos são desenvolvidos separadamente, mas permanecem conectados por uma mesma trajetória de investigação.
 
-> **Seis projetos, diferentes linguagens e uma mesma trajetória de experimentação entre arte, tecnologia e informação.**
+> **Sete projetos, diferentes linguagens e uma mesma trajetória de experimentação entre arte, tecnologia e informação.**
 
 ---
 
@@ -62,6 +62,8 @@ EXPERIÊNCIA 3D
 ARTE GENERATIVA
    ↓
 PROCESSAMENTO AUDIOVISUAL
+   ↓
+HOLOGRAMA E INTERAÇÃO POR VOZ
 ```
 
 Cada etapa utiliza uma linguagem tecnológica diferente, permitindo experimentar formas distintas de transformar conceitos abstratos em experiências visuais e interativas.
@@ -213,7 +215,7 @@ O mapa SVG do estado do Rio de Janeiro recebe efeitos de pulsação, enquanto pa
 
 ### Filtros e Experimentos Visuais
 
-A etapa final amplia a investigação para o campo do **processamento audiovisual em tempo real**, utilizando TouchDesigner.
+A sexta etapa amplia a investigação para o campo do **processamento audiovisual em tempo real**, utilizando TouchDesigner.
 
 Foram desenvolvidos diferentes experimentos de manipulação de imagem, filtros e interações visuais.
 
@@ -230,6 +232,43 @@ Foram desenvolvidos diferentes experimentos de manipulação de imagem, filtros 
 ### Tecnologias
 
 `TouchDesigner` · `TOPs` · `CHOPs` · `Arte Generativa` · `Interatividade`
+
+---
+
+## ETAPA 07 — Holograma por Voz
+
+### Holograma Naves do Conhecimento
+
+A sétima etapa leva a investigação para o **holograma e a interação por voz**. E se a cidade pudesse ser explorada pela voz? O projeto é um portal de baixo custo que vence o excesso de informação para revelar, e fazer divulgar, os espaços públicos do Rio de Janeiro: as **32 Naves do Conhecimento**.
+
+Com uma caixa de papelão, uma folha de acetato a 45° e um celular ou notebook, o efeito **Fantasma de Pepper** projeta o planeta, o mapa da cidade e a fachada de cada Nave, com endereço e horário. Sem feed e sem rolagem infinita: uma frase, e a voz leva você até lá.
+
+### Comandos de voz
+
+* `nave mapa` — começa a viagem: o planeta desce até o mapa;
+* `nave` + número + `decola` — abre uma Nave (ex.: “nave vinte e cinco decola”);
+* `nave planeta` — volta ao planeta e recomeça no mapa;
+* `nave sair` — fecha o aplicativo.
+
+### Recursos
+
+* Três modos de uso: Holograma Notebook, Holograma Celular e Navegação Normal;
+* Aplicativo instalável que funciona sem internet depois de instalado;
+* Trilha sonora com redução automática durante as falas;
+* Código aberto, pronto para ser recriado por escolas e comunidades (R$ 17 a R$ 42 em papelaria).
+
+### Acesso
+
+* 🌐 Aplicação: https://projetos-ebat.github.io/holograma-naves/
+* 💻 Código: https://github.com/Projetos-EBAT/holograma-naves
+* 📄 [Pitch: Holograma das Naves do Conhecimento do Rio](<ETAPAS/ETAPA 07/Pitch_ Holograma das Naves do Conhecimento do Rio.pdf>)
+* 🎙️ [Comandos de Voz do Holograma das Naves](<ETAPAS/ETAPA 07/Imprimir - Comandos de Voz do Holograma das Naves.pdf>)
+
+Criado por Marina Micas e Iara Bartalini.
+
+### Tecnologias
+
+`Reconhecimento de Voz` · `Holograma (Fantasma de Pepper)` · `PWA` · `JavaScript`
 
 ---
 
@@ -318,6 +357,11 @@ Assim como o conceito que dá nome ao projeto, cada experimento permanece conect
 
 ```text
 ┌─────────────────────────────────────────┐
+│     ETAPA 07 — HOLOGRAMA POR VOZ        │
+│     Voz • Holograma • Naves do Rio      │
+└─────────────────────┬───────────────────┘
+                      │
+┌─────────────────────▼───────────────────┐
 │        ETAPA 06 — TOUCHDESIGNER         │
 │       Vídeo • Filtros • Interação       │
 └─────────────────────┬───────────────────┘
