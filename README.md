@@ -268,7 +268,7 @@ Criado por Marina Micas e Iara Bartalini.
 
 ### Tecnologias
 
-`Reconhecimento de Voz` · `Holograma (Fantasma de Pepper)` · `PWA` · `JavaScript`
+`Vosk (WebAssembly)` · `vosk-model-small-pt-0.3` · `Silero VAD v5` · `ONNX Runtime Web` · `Web Audio API` · `AudioWorklet` · `Three.js` · `Shaders GLSL` · `Canvas 2D` · `PWA / Service Worker` · `JavaScript` · `Google Earth`
 
 ---
 
