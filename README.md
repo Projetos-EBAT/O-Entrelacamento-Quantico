@@ -428,6 +428,8 @@ A proposta pedagógica da formação valoriza a produção prática e o desenvol
 
 ## Licença
 
-Este projeto possui caráter **educacional, experimental e artístico**.
+Copyright © 2026 Marina Micas Jardim. **Todos os direitos reservados.**
 
-Para utilização, reprodução ou adaptação dos códigos, conteúdos e elementos visuais, recomenda-se consultar a autora.
+Este projeto possui caráter **educacional, experimental e artístico**. Todo o conteúdo deste repositório, incluindo códigos, textos, imagens, vídeos e elementos visuais, é protegido pela legislação de direitos autorais (Lei nº 9.610/1998).
+
+Nenhuma parte deste projeto pode ser copiada, reproduzida, modificada, distribuída ou utilizada, total ou parcialmente, sem autorização prévia e por escrito da autora. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
