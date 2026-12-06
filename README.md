@@ -1,4 +1,8 @@
+![O Entrelaçamento Quântico](thumbnail.png)
+
 # O Entrelaçamento Quântico
+
+[![Licença: CC BY-NC-SA 4.0](licenca-cc-by-nc-sa-4.0.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## ART.TECH — Processo Criativo
 
@@ -428,6 +432,13 @@ A proposta pedagógica da formação valoriza a produção prática e o desenvol
 
 ## Licença
 
-Este projeto possui caráter **educacional, experimental e artístico**.
+Copyright © 2026 Marina Micas Jardim | marinamicas
 
-Para utilização, reprodução ou adaptação dos códigos, conteúdos e elementos visuais, recomenda-se consultar a autora.
+Este projeto está licenciado sob a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+
+- ✅ **Compartilhar e adaptar:** você pode copiar, redistribuir e criar modificações a partir deste código.
+- 📌 **Dar os devidos créditos:** atribua a autoria a Marina Micas Jardim | marinamicas, indique se houve alterações e inclua um link para https://github.com/Projetos-EBAT/O-Entrelacamento-Quantico.
+- 🚫 **Uso não comercial:** não é permitido usar este material ou suas modificações para fins comerciais.
+- 🔄 **Compartilha igual:** modificações devem ser distribuídas sob esta mesma licença.
+
+Consulte o arquivo [LICENSE](./LICENSE.md) ou o [texto oficial da licença](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).
